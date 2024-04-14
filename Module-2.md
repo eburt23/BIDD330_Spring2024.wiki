@@ -14,3 +14,9 @@ I also found a few differences between Power BI and Tableau. Power BI is a Micro
 
 
 After viewing the advanced Tableau dashboard, I would like to ask Mary how important it is to use different types of charting i.e. bar charts from line charts, or does it rely on developer experience.  
+
+![image](https://github.com/eburt23/BIDD330_Spring2024/assets/111399149/b0e5ce50-f60c-4590-9236-1e5b8d830415)
+![image](https://github.com/eburt23/BIDD330_Spring2024/assets/111399149/ebda3a35-06d9-4581-9245-061a68fe6d08)
+
+
+
